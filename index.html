@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Rock Paper Scissors</h1>
+
+    <button
+      class="image-button" id="rockButton">
+      <img class="image-moves" src="images/rock-emoji.png" />
+    </button>
+
+    <button
+      class="image-button" id="paperButton">
+      <img class="image-moves" src="images/paper-emoji.png" />
+    </button>
+    
+    <button
+      class="image-button" id="scissorsButton">
+      <img class="image-moves" src="images/scissors-emoji.png" />
+    </button>
+
+    <p class="result"></p>
+    <p class="moves"></p>
+    <p class="score">Wins: 0, Losses: 0, Ties: 0</p>
+
+    <button
+      onclick="
+        score = {
+          wins: 0,
+          losses: 0,
+          ties: 0,
+        };
+
+        document.querySelector('.score').innerHTML =
+        `Wins: ${score.wins}, Losses: ${score.losses}, Ties: ${score.ties}`;
+      "
+    >
+      Reset Button
+    </button>
+
+    <script src="scipt.js"></script>
+</body>
+</html>
